@@ -5,13 +5,16 @@ public:
        int n= rooms.size();
        vector<bool> isvisited(n,false);
        visit.push(0);
+        isvisited[0]= true;
+
        while(!visit.empty()){
             int f= visit.front();
-            isvisited[f]= true;
             visit.pop();
             for(auto key:rooms[f]){
                 if(!isvisited[key]){
                     visit.push(key);
+                    isvisited[key]= true;
+
                 }
             }
        }
