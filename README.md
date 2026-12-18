@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0575-distribute-candies](https://github.com/gyanend0736/Leetcode/tree/master/0575-distribute-candies) |
 | [0605-can-place-flowers](https://github.com/gyanend0736/Leetcode/tree/master/0605-can-place-flowers) |
 | [0646-maximum-length-of-pair-chain](https://github.com/gyanend0736/Leetcode/tree/master/0646-maximum-length-of-pair-chain) |
+| [0695-max-area-of-island](https://github.com/gyanend0736/Leetcode/tree/master/0695-max-area-of-island) |
 | [0724-find-pivot-index](https://github.com/gyanend0736/Leetcode/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/gyanend0736/Leetcode/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/gyanend0736/Leetcode/tree/master/0735-asteroid-collision) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0174-dungeon-game](https://github.com/gyanend0736/Leetcode/tree/master/0174-dungeon-game) |
+| [0695-max-area-of-island](https://github.com/gyanend0736/Leetcode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/gyanend0736/Leetcode/tree/master/0733-flood-fill) |
 | [2352-equal-row-and-column-pairs](https://github.com/gyanend0736/Leetcode/tree/master/2352-equal-row-and-column-pairs) |
 ## Prefix Sum
@@ -230,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/gyanend0736/Leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/gyanend0736/Leetcode/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/gyanend0736/Leetcode/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0695-max-area-of-island](https://github.com/gyanend0736/Leetcode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/gyanend0736/Leetcode/tree/master/0733-flood-fill) |
 | [0841-keys-and-rooms](https://github.com/gyanend0736/Leetcode/tree/master/0841-keys-and-rooms) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/gyanend0736/Leetcode/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
@@ -289,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0530-minimum-absolute-difference-in-bst](https://github.com/gyanend0736/Leetcode/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0547-number-of-provinces](https://github.com/gyanend0736/Leetcode/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/gyanend0736/Leetcode/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0695-max-area-of-island](https://github.com/gyanend0736/Leetcode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/gyanend0736/Leetcode/tree/master/0733-flood-fill) |
 | [0841-keys-and-rooms](https://github.com/gyanend0736/Leetcode/tree/master/0841-keys-and-rooms) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/gyanend0736/Leetcode/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
@@ -384,5 +388,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/gyanend0736/Leetcode/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/gyanend0736/Leetcode/tree/master/0695-max-area-of-island) |
 | [1971-find-if-path-exists-in-graph](https://github.com/gyanend0736/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
